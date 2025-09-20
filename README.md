@@ -1,23 +1,24 @@
-# Week 1 Starter: System Info Monitor
+# Week 2: Log System Info to File
 
-Welcome to the first assignment in *Data Center Technologies 2025 Fall*.
+## Objective
+
+Write a Python script that:
+- Collects current CPU, memory, and disk usage
+- Adds a timestamp
+- Formats the data into a log line
+- Appends the line to a file named `log.txt`
+- Prints the line to the terminal
+
+Use GitHub Copilot to assist you — complete the TODO sections in `main.py`.
 
 ## Instructions
 
-1. Accept the assignment link from GitHub Classroom.
-2. Open the repository in Codespaces (when available), or clone locally.
-3. In `main.py`, use the `psutil` library to print:
-   - CPU usage
-   - Memory usage
-   - Disk usage
-4. Make at least one `git commit` and `git push` after making your changes.
-5. Submit the assignment (just push is enough; I’ll check the repo).
+1. Accept the GitHub Classroom assignment
+2. Open the repository in Codespaces
+3. Open `main.py`
+4. Use Copilot to fill in the missing code
+5. Run the script multiple times
+6. Check that `log.txt` is updated
+7. Push your code to GitHub
 
-## Setup
-
-- The `requirements.txt` file includes `psutil` as the only dependency.
-- Use the default Python environment in Codespaces or local.
-- You can run the script with:
-
-```bash
-python main.py
+## Example log line
